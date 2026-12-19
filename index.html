@@ -120,37 +120,92 @@
         </section>
       </div>
     </section>
-    <section class="seccion ancho consulta" aria-labelledby="titulo-consulta">
-      <h2 id="titulo-consulta">Cómo consultar</h2>
-      <dl>
+    <section class="seccion ancho consulta" id="consulta" aria-labelledby="titulo-consulta">
+      <div class="consulta-cabecera">
         <div>
-          <dt>Para una reparación</dt>
-          <dd>Contanos qué equipo tenés, qué falla presenta y cuándo empezó. Si conocés la marca y el modelo, incluilos.</dd>
+          <p class="etiqueta">Reparaciones</p>
+          <h2 id="titulo-consulta">Qué contar sobre la falla</h2>
         </div>
-        <div>
-          <dt>Para un repuesto</dt>
-          <dd>Indicá qué pieza buscás y para qué equipo. Si podés, adjuntá una foto de la pieza y anotá el modelo.</dd>
-        </div>
-      </dl>
+        <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20una%20reparaci%C3%B3n.%0AEquipo%3A%0AMarca%20y%20modelo%3A%0AFalla%3A">Consultar por una falla <span class="flecha" aria-hidden="true"></span></a>
+      </div>
+      <ol class="pasos">
+        <li>
+          <h3>Identificá el equipo</h3>
+          <p>Decinos si es un lavarropas, un horno eléctrico, un ventilador o una herramienta. Sumá la marca y el modelo si los tenés.</p>
+        </li>
+        <li>
+          <h3>Describí qué pasa</h3>
+          <p>Por ejemplo, si el lavarropas queda con agua o el ventilador hace ruido al girar. Contanos cuándo empezó la falla.</p>
+        </li>
+        <li>
+          <h3>Adjuntá una foto si ayuda</h3>
+          <p>Si ya tenés una foto del equipo o del detalle que querés mostrar, podés sumarla al mensaje de WhatsApp.</p>
+        </li>
+      </ol>
     </section>
-    <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
-      <div class="ancho contacto-interior">
-        <div>
-          <p class="localidad">Villa Ángela, Chaco</p>
-          <h2 id="titulo-contacto">Hablemos por WhatsApp</h2>
-          <p>Coordiná una reparación o consultá por un repuesto.</p>
+    <section class="guia" id="guia-repuestos" aria-labelledby="titulo-guia">
+      <div class="ancho guia-interior">
+        <div class="guia-texto">
+          <p class="etiqueta">Guía de repuestos</p>
+          <h2 id="titulo-guia">Cómo identificar la pieza</h2>
+          <ul>
+            <li><strong>Modelo.</strong> Anotá el modelo completo del equipo. Suele aparecer en una etiqueta o en el manual.</li>
+            <li><strong>Forma y encastre.</strong> Si tenés la pieza a mano, mandá una foto de frente y otra del lado de los anclajes o conectores.</li>
+          </ul>
+          <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20la%20compatibilidad%20de%20un%20repuesto.%0AEquipo%20y%20modelo%3A%0APieza%3A">Consultar por compatibilidad <span class="flecha" aria-hidden="true"></span></a>
         </div>
-        <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Abrir WhatsApp <span class="flecha" aria-hidden="true"></span></a>
+        <figure class="guia-figura">
+          <div class="guia-imagen">
+            <img src="./assets/detalle-pieza-horno.webp" width="196" height="109" alt="Detalle del eje y los orificios de anclaje de una pieza para horno eléctrico" loading="lazy" decoding="async">
+          </div>
+          <figcaption>Detalle ilustrativo de una pieza para horno eléctrico, tomado de una publicación del taller.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="seccion ancho preguntas" id="preguntas" aria-labelledby="titulo-preguntas">
+      <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+      <div class="preguntas-lista">
+        <details>
+          <summary>¿Puedo comprar un repuesto por separado?</summary>
+          <p>Sí. Servis Emanuel vende repuestos al público. Podés consultar qué pieza corresponde a tu equipo y coordinar la compra por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿Puedo consultar si no encuentro el modelo?</summary>
+          <p>Sí. Para empezar, indicá qué tipo de equipo tenés, su marca si la conocés y una foto donde se vea el equipo completo.</p>
+        </details>
+        <details>
+          <summary>¿Qué cuento si la falla aparece de vez en cuando?</summary>
+          <p>Describí en qué momento aparece. Por ejemplo, si el lavarropas falla al desagotar o la herramienta se detiene después de unos minutos.</p>
+        </details>
       </div>
     </section>
   </main>
-  <footer class="pie">
-    <div class="ancho pie-interior">
-      <div>
-        <a class="marca" href="#inicio" aria-label="Servis Emanuel, volver al inicio"><span class="marca-simbolo" aria-hidden="true"></span><span>Servis <strong>Emanuel</strong></span></a>
-        <p>Repuestos y servicios · Villa Ángela, Chaco</p>
+  <footer class="pie" id="contacto">
+    <div class="ancho">
+      <div class="pie-principal">
+        <div class="pie-marca">
+          <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio"><span class="marca-simbolo" aria-hidden="true"></span><span>Servis <strong>Emanuel</strong></span></a>
+          <p>Taller de reparación de electrodomésticos y herramientas. Venta de repuestos al público.</p>
+        </div>
+        <nav class="pie-nav" aria-label="Navegación del pie de página">
+          <p class="pie-titulo">En esta página</p>
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#repuestos">Repuestos</a></li>
+            <li><a href="#consulta">Cómo consultar</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+        <div class="pie-contacto">
+          <p class="pie-titulo">Contacto</p>
+          <p class="localidad">Villa Ángela, Chaco</p>
+          <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Abrir WhatsApp <span class="flecha" aria-hidden="true"></span></a>
+        </div>
       </div>
-      <a class="enlace" href="#inicio">Volver al inicio <span class="flecha flecha-arriba" aria-hidden="true"></span></a>
+      <div class="pie-cierre">
+        <span class="pie-trazo" aria-hidden="true"></span>
+        <a class="enlace" href="#inicio">Volver al inicio <span class="flecha flecha-arriba" aria-hidden="true"></span></a>
+      </div>
     </div>
   </footer>
 </body>
