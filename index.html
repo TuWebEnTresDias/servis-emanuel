@@ -16,10 +16,7 @@
   <a class="salto" href="#contenido">Ir al contenido</a>
   <header class="barra">
     <div class="ancho barra-interior">
-      <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio">
-        <span class="marca-simbolo" aria-hidden="true"></span>
-        <span>Servis <strong>Emanuel</strong></span>
-      </a>
+      <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio"><span class="marca-simbolo" aria-hidden="true"></span><span>Servis <strong>Emanuel</strong></span></a>
       <nav aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
         <a href="#repuestos">Repuestos</a>
@@ -28,83 +25,129 @@
     </div>
   </header>
   <main id="contenido" tabindex="-1">
-    <section class="portada" aria-labelledby="titulo">
-      <div class="ancho portada-interior">
-        <div class="portada-texto">
+    <section class="portada ancho" aria-labelledby="titulo">
+      <div class="portada-texto">
+        <p class="localidad">Villa Ángela, Chaco</p>
+        <h1 id="titulo">Reparación <span>y repuestos</span></h1>
+        <p class="resumen">Reparamos electrodomésticos y herramientas. Vendemos repuestos al público y atendemos consultas por WhatsApp.</p>
+        <div class="acciones">
+          <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Consultar por WhatsApp <span class="flecha" aria-hidden="true"></span></a>
+          <a class="enlace" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <figure class="portada-figura">
+        <div class="portada-imagen">
+          <span class="portada-arco" aria-hidden="true"></span>
+          <img class="ventilador" src="./assets/ventilador.webp" width="203" height="513" alt="Ventilador de pie ilustrado" fetchpriority="high">
+          <div class="portada-pieza"><img src="./assets/engranaje-batidora.webp" width="264" height="234" alt="Engranaje para batidora ilustrado"></div>
+        </div>
+        <figcaption>Ilustraciones de las publicaciones de Servis Emanuel.</figcaption>
+      </figure>
+    </section>
+    <section class="seccion ancho" id="servicios" aria-labelledby="titulo-servicios">
+      <h2 id="titulo-servicios">Qué reparamos</h2>
+      <div class="servicios">
+        <article class="servicio electro">
+          <h3>Electrodomésticos</h3>
+          <ul class="equipos">
+            <li>Lavarropas</li>
+            <li>Hornos eléctricos</li>
+            <li>Ventiladores</li>
+          </ul>
+          <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20la%20reparaci%C3%B3n%20de%20un%20electrodom%C3%A9stico.">Consultar por un electrodoméstico <span class="flecha" aria-hidden="true"></span></a>
+        </article>
+        <article class="servicio herramientas">
+          <h3>Herramientas</h3>
+          <ul class="tipos">
+            <li>Eléctricas</li>
+            <li>Inalámbricas</li>
+            <li>A explosión</li>
+          </ul>
+          <p>Si consultás por una hidrolavadora u otra herramienta, indicá el tipo de equipo y qué falla presenta.</p>
+          <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20la%20reparaci%C3%B3n%20de%20una%20herramienta.">Consultar por una herramienta <span class="flecha" aria-hidden="true"></span></a>
+        </article>
+      </div>
+    </section>
+    <section class="franja" id="repuestos" aria-labelledby="titulo-repuestos">
+      <div class="seccion ancho">
+        <div class="encabezado">
+          <div>
+            <p class="etiqueta">Venta al público</p>
+            <h2 id="titulo-repuestos">Repuestos</h2>
+          </div>
+          <div class="repuestos-intro">
+            <p>Consultá por compatibilidad y disponibilidad antes de elegir una pieza.</p>
+            <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20un%20repuesto.">Consultar por otro repuesto <span class="flecha" aria-hidden="true"></span></a>
+          </div>
+        </div>
+        <section class="galeria" aria-labelledby="titulo-galeria">
+          <h3 id="titulo-galeria">Galería de repuestos</h3>
+          <p class="galeria-nota">Ejemplos ilustrados de las publicaciones de Servis Emanuel.</p>
+          <ul class="productos">
+          <li class="producto">
+            <div class="producto-imagen"><img src="./assets/bomba-desagote.webp" width="289" height="333" alt="Vista frontal de una bomba de desagote con tres anclajes" loading="lazy" decoding="async"></div>
+            <div class="producto-texto">
+              <h3>Bombas de desagote</h3>
+              <p>Para lavarropas</p>
+              <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20una%20bomba%20de%20desagote%20para%20lavarropas." aria-label="Consultar por una bomba de desagote para lavarropas">Consultar <span class="flecha" aria-hidden="true"></span></a>
+            </div>
+          </li>
+          <li class="producto">
+            <div class="producto-imagen"><img src="./assets/engranaje-batidora.webp" width="264" height="234" alt="Engranaje dentado con centro metálico" loading="lazy" decoding="async"></div>
+            <div class="producto-texto">
+              <h3>Engranajes</h3>
+              <p>Para batidoras</p>
+              <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20un%20engranaje%20para%20batidora." aria-label="Consultar por un engranaje para batidora">Consultar <span class="flecha" aria-hidden="true"></span></a>
+            </div>
+          </li>
+          <li class="producto">
+            <div class="producto-imagen"><img src="./assets/acrilico-lavarropas.webp" width="480" height="321" alt="Acrílico circular transparente de una puerta de lavarropas" loading="lazy" decoding="async"></div>
+            <div class="producto-texto">
+              <h3>Acrílicos de puerta</h3>
+              <p>Para lavarropas</p>
+              <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20un%20acr%C3%ADlico%20de%20puerta%20para%20lavarropas." aria-label="Consultar por un acrílico de puerta para lavarropas">Consultar <span class="flecha" aria-hidden="true"></span></a>
+            </div>
+          </li>
+          <li class="producto">
+            <div class="producto-imagen"><img src="./assets/selectores-horno.webp" width="599" height="221" alt="Tres selectores con terminales metálicas" loading="lazy" decoding="async"></div>
+            <div class="producto-texto">
+              <h3>Selectores</h3>
+              <p>Para hornos eléctricos</p>
+              <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20un%20selector%20para%20horno%20el%C3%A9ctrico." aria-label="Consultar por un selector para horno eléctrico">Consultar <span class="flecha" aria-hidden="true"></span></a>
+            </div>
+          </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+    <section class="seccion ancho consulta" aria-labelledby="titulo-consulta">
+      <h2 id="titulo-consulta">Cómo consultar</h2>
+      <dl>
+        <div>
+          <dt>Para una reparación</dt>
+          <dd>Contanos qué equipo tenés, qué falla presenta y cuándo empezó. Si conocés la marca y el modelo, incluilos.</dd>
+        </div>
+        <div>
+          <dt>Para un repuesto</dt>
+          <dd>Indicá qué pieza buscás y para qué equipo. Si podés, adjuntá una foto de la pieza y anotá el modelo.</dd>
+        </div>
+      </dl>
+    </section>
+    <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="ancho contacto-interior">
+        <div>
           <p class="localidad">Villa Ángela, Chaco</p>
-          <h1 id="titulo">Reparación <span>y repuestos.</span></h1>
-          <p class="resumen">Reparamos electrodomésticos y herramientas. También vendemos repuestos al público.</p>
-          <div class="acciones">
-            <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Consultar por WhatsApp <span class="flecha flecha-externa" aria-hidden="true"></span></a>
-          </div>
+          <h2 id="titulo-contacto">Hablemos por WhatsApp</h2>
+          <p>Coordiná una reparación o consultá por un repuesto.</p>
         </div>
-        <figure class="portada-figura">
-          <div class="plano" aria-hidden="true">
-            <span class="plano-borde"></span>
-            <span class="guia guia-horizontal"></span><span class="guia guia-vertical"></span>
-            <span class="lavarropas"><span class="panel"><i></i><i></i></span><span class="tambor"><i></i></span></span>
-            <span class="rodamiento"></span>
-            <span class="detalle detalle-superior"></span><span class="detalle detalle-inferior"></span>
-          </div>
-          <figcaption>Ilustración técnica</figcaption>
-        </figure>
+        <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Abrir WhatsApp <span class="flecha" aria-hidden="true"></span></a>
       </div>
-    </section>
-    <section class="ancho seccion servicios" id="servicios" aria-labelledby="titulo-servicios">
-      <div class="introduccion">
-        <div>
-          <p class="etiqueta">Servicios</p>
-          <h2 id="titulo-servicios">¿Qué necesitás reparar?</h2>
-        </div>
-        <p>Contanos qué equipo tenés y qué falla presenta. Si conocés la marca y el modelo, incluilos en tu consulta.</p>
-      </div>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <div>
-            <h3>Electrodomésticos</h3>
-            <p>Lavarropas, hornos eléctricos y ventiladores.</p>
-          </div>
-          <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20la%20reparaci%C3%B3n%20de%20un%20electrodom%C3%A9stico.">Consultar por un electrodoméstico <span class="flecha flecha-externa" aria-hidden="true"></span></a>
-        </article>
-        <article class="tarjeta">
-          <div>
-            <h3>Herramientas</h3>
-            <p>Herramientas eléctricas, inalámbricas y a explosión.</p>
-          </div>
-          <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20la%20reparaci%C3%B3n%20de%20una%20herramienta.">Consultar por una herramienta <span class="flecha flecha-externa" aria-hidden="true"></span></a>
-        </article>
-      </div>
-    </section>
-    <section class="franja-repuestos" id="repuestos" aria-labelledby="titulo-repuestos">
-      <div class="ancho seccion repuestos">
-        <div>
-          <p class="etiqueta">Venta al público</p>
-          <h2 id="titulo-repuestos">Repuestos</h2>
-          <p>Enviá la marca y el modelo del equipo o una foto de la pieza para consultar compatibilidad y disponibilidad.</p>
-        </div>
-        <ul class="lista-repuestos" aria-label="Ejemplos de repuestos">
-          <li><span class="pieza pieza-bomba" aria-hidden="true"></span><a href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20una%20bomba%20de%20desagote%20para%20lavarropas.">Bombas de desagote para lavarropas <span class="flecha flecha-externa" aria-hidden="true"></span></a></li>
-          <li><span class="pieza pieza-engranaje" aria-hidden="true"></span><a href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20un%20engranaje%20para%20batidora.">Engranajes para batidoras <span class="flecha flecha-externa" aria-hidden="true"></span></a></li>
-          <li><span class="pieza pieza-horno" aria-hidden="true"></span><a href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20un%20repuesto%20para%20horno%20el%C3%A9ctrico.">Repuestos para hornos eléctricos <span class="flecha flecha-externa" aria-hidden="true"></span></a></li>
-        </ul>
-      </div>
-    </section>
-    <section class="ancho seccion contacto" id="contacto" aria-labelledby="titulo-contacto">
-      <div>
-        <p class="etiqueta">Contacto</p>
-        <h2 id="titulo-contacto">Hablemos por WhatsApp</h2>
-        <p>Coordiná una reparación o consultá por un repuesto en Villa Ángela, Chaco.</p>
-      </div>
-      <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Abrir WhatsApp <span class="flecha flecha-externa" aria-hidden="true"></span></a>
     </section>
   </main>
   <footer class="pie">
     <div class="ancho pie-interior">
       <div>
-        <a class="marca" href="#inicio" aria-label="Servis Emanuel, volver al inicio">
-          <span class="marca-simbolo" aria-hidden="true"></span>
-          <span>Servis <strong>Emanuel</strong></span>
-        </a>
+        <a class="marca" href="#inicio" aria-label="Servis Emanuel, volver al inicio"><span class="marca-simbolo" aria-hidden="true"></span><span>Servis <strong>Emanuel</strong></span></a>
         <p>Repuestos y servicios · Villa Ángela, Chaco</p>
       </div>
       <a class="enlace" href="#inicio">Volver al inicio <span class="flecha flecha-arriba" aria-hidden="true"></span></a>
