@@ -486,3 +486,13 @@ h3 { font-size: clamp(1.3rem, 2.45vw, 2.15rem); letter-spacing: -.04em; }
   .firma-emanuel-nombre strong { color: #a54106; }
   .firma-emanuel-movil .boton { margin-top: .35rem; }
 }
+
+.pie-correo {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-block: .2rem .65rem;
+  color: inherit;
+  overflow-wrap: anywhere;
+  text-underline-offset: .19em;
+}
