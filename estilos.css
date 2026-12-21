@@ -458,3 +458,31 @@ h3 { font-size: clamp(1.3rem, 2.45vw, 2.15rem); letter-spacing: -.04em; }
 .repuestos-ilustrados { margin-top: 1.25rem; }
 .repuestos-ilustrados summary { cursor: pointer; color: var(--profundo); font-weight: 740; width: fit-content; }
 @media (max-width: 680px) { .marca-logo { width: 2.9rem; height: 2.9rem; } }
+
+/* Identidad gráfica provista por Servis Emanuel. */
+.firma-emanuel {
+  margin-block: clamp(1rem, 3vw, 2.5rem) 0;
+  overflow: hidden;
+  border: 1px solid var(--linea);
+  border-radius: 1rem;
+  background: var(--blanco);
+  box-shadow: 0 .65rem 1.8rem rgb(16 43 87 / .11);
+}
+.firma-emanuel-banner { width: 100%; height: auto; }
+.firma-emanuel-movil { display: none; }
+@media (max-width: 800px) {
+  .firma-emanuel-banner { display: none; }
+  .firma-emanuel-movil {
+    display: grid;
+    justify-items: center;
+    gap: .4rem;
+    padding: 1.1rem .8rem 1.25rem;
+    text-align: center;
+    background: linear-gradient(145deg, #fff, #edf2f8);
+    border-top: 4px solid var(--acento);
+  }
+  .firma-emanuel-movil img { width: min(12rem, 74%); height: auto; border-radius: .5rem; }
+  .firma-emanuel-nombre { font-size: clamp(1.5rem, 7vw, 2rem); font-weight: 850; color: var(--profundo); line-height: 1.15; }
+  .firma-emanuel-nombre strong { color: #a54106; }
+  .firma-emanuel-movil .boton { margin-top: .35rem; }
+}
