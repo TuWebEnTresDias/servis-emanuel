@@ -434,3 +434,27 @@ h3 { font-size: clamp(1.3rem, 2.45vw, 2.15rem); letter-spacing: -.04em; }
 @media (prefers-reduced-motion: reduce) {
   .boton { transition: none; }
 }
+
+/* Identidad y fotos del catálogo compartido por el negocio. */
+.marca-logo { width: 3.25rem; height: 3.25rem; border-radius: .55rem; object-fit: contain; background: #000; }
+.portada-catalogo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: clamp(.35rem, 1.1vw, .75rem);
+  padding: clamp(.45rem, 1.3vw, .95rem);
+  border-radius: 1rem;
+}
+.portada-catalogo::before { content: none; }
+.portada-tarjeta {
+  position: relative; display: grid; place-items: center; min-width: 0; min-height: 0;
+  overflow: hidden; padding: .45rem; background: #fff; border-radius: .65rem;
+}
+.portada-tarjeta-principal { grid-row: 1 / -1; grid-template-rows: minmax(0, 1fr) auto; }
+.portada-tarjeta img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.portada-tarjeta span { color: var(--profundo); font-weight: 750; font-size: clamp(.69rem, 1.15vw, .94rem); padding: .35rem .15rem; text-align: center; }
+.producto-foto { overflow: hidden; border-radius: .75rem; }
+.producto-foto .producto-imagen { background: #fff; }
+.repuestos-ilustrados { margin-top: 1.25rem; }
+.repuestos-ilustrados summary { cursor: pointer; color: var(--profundo); font-weight: 740; width: fit-content; }
+@media (max-width: 680px) { .marca-logo { width: 2.9rem; height: 2.9rem; } }

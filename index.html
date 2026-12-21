@@ -10,13 +10,13 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <title>Servis Emanuel | Reparaciones y repuestos en Villa Ángela</title>
   <link rel="stylesheet" href="./estilos.css">
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="./assets/tiendanube/logo.webp" type="image/webp">
 </head>
 <body id="inicio">
   <a class="salto" href="#contenido">Ir al contenido</a>
   <header class="barra">
     <div class="ancho barra-interior">
-      <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio"><span class="marca-simbolo" aria-hidden="true"></span><span>Servis <strong>Emanuel</strong></span></a>
+      <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio"><img class="marca-logo" src="./assets/tiendanube/logo.webp" alt="" width="52" height="52"><span>Servis <strong>Emanuel</strong></span></a>
       <nav aria-label="Navegación principal">
         <a href="#servicios">Servicios</a>
         <a href="#repuestos">Repuestos</a>
@@ -32,16 +32,23 @@
         <p class="resumen">Reparamos electrodomésticos y herramientas. Vendemos repuestos al público y atendemos consultas por WhatsApp.</p>
         <div class="acciones">
           <a class="boton" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20hacer%20una%20consulta.">Consultar por WhatsApp <span class="flecha" aria-hidden="true"></span></a>
-          <a class="enlace" href="#servicios">Ver servicios</a>
+          <a class="enlace" href="#repuestos">Ver repuestos</a>
         </div>
       </div>
       <figure class="portada-figura">
-        <div class="portada-imagen">
-          <span class="portada-arco" aria-hidden="true"></span>
-          <img class="ventilador" src="./assets/ventilador.webp" width="203" height="513" alt="Ventilador de pie ilustrado" fetchpriority="high">
-          <div class="portada-pieza"><img src="./assets/engranaje-batidora.webp" width="264" height="234" alt="Engranaje para batidora ilustrado"></div>
+        <div class="portada-imagen portada-catalogo">
+          <div class="portada-tarjeta portada-tarjeta-principal">
+            <img src="./assets/tiendanube/repuesto-1.webp" width="1024" height="856" alt="Electroválvula con conectores azules" fetchpriority="high">
+            <span>Repuestos para electrodomésticos</span>
+          </div>
+          <div class="portada-tarjeta">
+            <img src="./assets/tiendanube/repuesto-7.webp" width="1024" height="946" alt="Temporizador con soporte metálico">
+          </div>
+          <div class="portada-tarjeta">
+            <img src="./assets/tiendanube/repuesto-10.webp" width="1024" height="1288" alt="Capacitor rectangular con terminales">
+          </div>
         </div>
-        <figcaption>Ilustraciones de las publicaciones de Servis Emanuel.</figcaption>
+        <figcaption>Fotos del catálogo de Servis Emanuel.</figcaption>
       </figure>
     </section>
     <section class="seccion ancho" id="servicios" aria-labelledby="titulo-servicios">
@@ -82,7 +89,71 @@
         </div>
         <section class="galeria" aria-labelledby="titulo-galeria">
           <h3 id="titulo-galeria">Galería de repuestos</h3>
-          <p class="galeria-nota">Ejemplos ilustrados de las publicaciones de Servis Emanuel.</p>
+          <p class="galeria-nota">Fotos de la tienda de Servis Emanuel. Enviá la marca y el modelo de tu equipo para confirmar la pieza.</p>
+          <ul class="productos">
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-1.webp" width="1024" height="856" alt="Electroválvula blanca de doble cuerpo con conectores azules" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Electroválvula doble</h3><p>Con conectores azules</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Electrov%C3%A1lvula%20doble." aria-label="Consultar por Electroválvula doble">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-2.webp" width="1024" height="1084" alt="Electroválvula con bobina y entrada roscada" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Electroválvula simple</h3><p>Con entrada roscada</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Electrov%C3%A1lvula%20simple." aria-label="Consultar por Electroválvula simple">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-3.webp" width="1024" height="851" alt="Traba blanca con conexiones eléctricas" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Traba de puerta</h3><p>Para lavarropas, según modelo</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Traba%20de%20puerta." aria-label="Consultar por Traba de puerta">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-4.webp" width="1024" height="656" alt="Soporte metálico con abertura circular" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Soporte metálico</h3><p>Consultar medida y aplicación</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Soporte%20met%C3%A1lico." aria-label="Consultar por Soporte metálico">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-5.webp" width="1024" height="929" alt="Interruptor blanco con pulsador y terminales metálicas" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Interruptor con pulsador</h3><p>Consultar por sus terminales</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Interruptor%20con%20pulsador." aria-label="Consultar por Interruptor con pulsador">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-6.webp" width="1024" height="1093" alt="Control redondo con eje y terminales" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Control con perilla</h3><p>Consultar por tipo y conexión</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Control%20con%20perilla." aria-label="Consultar por Control con perilla">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-7.webp" width="1024" height="946" alt="Temporizador con placa de datos y soporte" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Temporizador</h3><p>Consultar por código de pieza</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Temporizador." aria-label="Consultar por Temporizador">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-8.webp" width="1024" height="696" alt="Dos mecanismos con soportes metálicos" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Mecanismos con soporte</h3><p>Consultar compatibilidad</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Mecanismos%20con%20soporte." aria-label="Consultar por Mecanismos con soporte">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-9.webp" width="1024" height="1046" alt="Capacitores amarillos conectados por cables" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Capacitores con cables</h3><p>Consultar por capacidad y voltaje</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Capacitores%20con%20cables." aria-label="Consultar por Capacitores con cables">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+            <li class="producto producto-foto">
+              <div class="producto-imagen"><img src="./assets/tiendanube/repuesto-10.webp" width="1024" height="1288" alt="Capacitor rectangular negro con terminales superiores" loading="lazy" decoding="async"></div>
+              <div class="producto-texto"><h3>Capacitor con terminales</h3><p>Consultar por capacidad y voltaje</p>
+                <a class="enlace" href="https://wa.me/5493735622561?text=Hola%2C%20Servis%20Emanuel.%20Quisiera%20consultar%20por%20este%20repuesto%3A%20Capacitor%20con%20terminales." aria-label="Consultar por Capacitor con terminales">Consultar <span class="flecha" aria-hidden="true"></span></a>
+              </div>
+            </li>
+          </ul>
+          <details class="repuestos-ilustrados">
+            <summary>Más repuestos: ejemplos ilustrados</summary>
           <ul class="productos">
           <li class="producto">
             <div class="producto-imagen"><img src="./assets/bomba-desagote.webp" width="289" height="333" alt="Vista frontal de una bomba de desagote con tres anclajes" loading="lazy" decoding="async"></div>
@@ -117,6 +188,7 @@
             </div>
           </li>
           </ul>
+          </details>
         </section>
       </div>
     </section>
@@ -184,7 +256,7 @@
     <div class="ancho">
       <div class="pie-principal">
         <div class="pie-marca">
-          <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio"><span class="marca-simbolo" aria-hidden="true"></span><span>Servis <strong>Emanuel</strong></span></a>
+          <a class="marca" href="#inicio" aria-label="Servis Emanuel, inicio"><img class="marca-logo" src="./assets/tiendanube/logo.webp" alt="" width="52" height="52"><span>Servis <strong>Emanuel</strong></span></a>
           <p>Taller de reparación de electrodomésticos y herramientas. Venta de repuestos al público.</p>
         </div>
         <nav class="pie-nav" aria-label="Navegación del pie de página">
