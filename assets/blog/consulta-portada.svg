@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Preparar una consulta por reparación o repuesto</title>
+<desc id="desc">Ilustración editorial de una tarjeta con datos de un equipo y una pieza, acompañada de una lupa. No representa una reparación real.</desc>
+<rect width="1200" height="760" rx="34" fill="#faf8f2"/>
+<path d="M0 0h1200v84H0z" fill="#102b57"/>
+<path d="M0 84h1200" stroke="#ffb34f" stroke-width="8"/>
+<circle cx="1050" cy="150" r="114" fill="#edf2f8"/>
+<path d="M70 160h480" stroke="#133d87" stroke-width="4"/>
+<text x="76" y="126" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#133d87">ANTES DE ESCRIBIR</text>
+<text x="76" y="235" font-family="Arial,sans-serif" font-size="66" font-weight="800" fill="#101e37">Reuní los datos.</text>
+<text x="76" y="310" font-family="Arial,sans-serif" font-size="66" font-weight="800" fill="#133d87">No adivines la falla.</text>
+<text x="78" y="365" font-family="Arial,sans-serif" font-size="25" fill="#43556d">Una consulta clara empieza con información visible,</text>
+<text x="78" y="403" font-family="Arial,sans-serif" font-size="25" fill="#43556d">sin abrir ni desmontar el equipo.</text>
+<rect x="76" y="480" width="650" height="194" rx="20" fill="#fffdf9" stroke="#c5cbd2" stroke-width="3"/>
+<circle cx="144" cy="548" r="31" fill="#edf2f8" stroke="#133d87" stroke-width="4"/>
+<path d="M167 573l31 31" stroke="#133d87" stroke-width="12" stroke-linecap="round"/>
+<rect x="242" y="516" width="420" height="20" rx="10" fill="#133d87"/>
+<rect x="242" y="552" width="330" height="14" rx="7" fill="#c5cbd2"/>
+<rect x="242" y="580" width="360" height="14" rx="7" fill="#c5cbd2"/>
+<rect x="242" y="615" width="190" height="34" rx="17" fill="#ffb34f"/>
+<text x="266" y="639" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#101e37">MARCA · MODELO · SÍNTOMA</text>
+<rect x="802" y="232" width="300" height="356" rx="27" fill="#fffdf9" stroke="#133d87" stroke-width="5"/>
+<rect x="835" y="268" width="234" height="188" rx="18" fill="#edf2f8"/>
+<circle cx="952" cy="365" r="68" fill="#fffdf9" stroke="#102b57" stroke-width="9"/>
+<circle cx="952" cy="365" r="43" fill="#d7e4f1"/>
+<path d="M998 415l43 43" stroke="#102b57" stroke-width="18" stroke-linecap="round"/>
+<rect x="841" y="485" width="217" height="12" rx="6" fill="#c5cbd2"/>
+<rect x="841" y="511" width="164" height="12" rx="6" fill="#c5cbd2"/>
+<rect x="841" y="542" width="118" height="20" rx="10" fill="#ffb34f"/>
+<circle cx="116" cy="723" r="8" fill="#ffb34f"/><circle cx="143" cy="723" r="8" fill="#133d87"/><circle cx="170" cy="723" r="8" fill="#c5cbd2"/>
+<text x="930" y="710" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#43556d">SERVIS EMANUEL · GUÍA PRÁCTICA</text>
+</svg>
