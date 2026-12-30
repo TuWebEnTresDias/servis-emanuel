@@ -7,3 +7,5 @@
 - [Servicios](https://servis-emanuel.com/#servicios): reparación de electrodomésticos y herramientas.
 - [Repuestos](https://servis-emanuel.com/#repuestos): catálogo ilustrativo y consultas de compatibilidad y disponibilidad.
 - [Contacto](https://servis-emanuel.com/#contacto): vías de consulta del negocio.
+- [Blog](https://servis-emanuel.com/blogs/): artículos para preparar consultas de reparación y repuestos.
+- [Cómo preparar una consulta por reparación o repuesto](https://servis-emanuel.com/blogs/consulta-reparacion-repuesto-datos-utiles/): guía para reunir datos del equipo y describir lo observado sin desmontarlo.
