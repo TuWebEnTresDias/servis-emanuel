@@ -64,10 +64,29 @@
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 
 /* Ilustraciones editoriales originales del blog. */
-.blog-cover { min-width: 0; overflow: hidden; border: 1px solid #a8bdd9; border-radius: .7rem; background: var(--papel); }
-.blog-cover img { width: 100%; height: 100%; min-height: 18rem; object-fit: cover; }
+.blog-cover { min-width: 0; align-self: center; overflow: hidden; border: 1px solid #a8bdd9; border-radius: .7rem; background: var(--papel); }
+.blog-cover img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 760; object-fit: contain; }
 .blog-cover figcaption { padding: .35rem .6rem .55rem; color: var(--texto); font-size: .78rem; line-height: 1.4; }
 .articulo-infografia { margin: 1.2rem 0; overflow: hidden; border: 1px solid #c5cbd2; border-radius: .75rem; background: var(--blanco); box-shadow: 0 .4rem 1.15rem rgb(16 43 87 / .08); }
 .articulo-infografia img { width: 100%; height: auto; }
 .articulo-infografia figcaption { padding: .65rem .85rem; color: var(--texto); font-size: .86rem; }
-@media (max-width: 740px) { .blog-cover img { min-height: 14rem; } }
+/* Versión legible de la infografía en pantallas estrechas. */
+.articulo-infografia img { display: block; }
+.infografia-compacta { display: none; }
+@media (max-width: 960px) {
+  .articulo-infografia > img { display: none; }
+  .infografia-compacta { display: block; padding: clamp(.8rem, 3vw, 1.25rem); background: #faf8f2; border-top: 5px solid var(--acento); }
+  .infografia-compacta .blog-meta { margin: 0 0 .4rem; font-size: .8rem; }
+  .infografia-compacta h3 { margin: .25rem 0 .65rem; font-size: clamp(1.2rem, 4vw, 1.65rem); line-height: 1.25; }
+  .infografia-compacta p { margin: 0; font-size: .95rem; line-height: 1.5; }
+  .infografia-compacta ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: .85rem 0; padding: 0; list-style: none; }
+  .infografia-compacta li { display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-items: start; gap: .6rem; margin: 0; padding: .75rem; border: 1px solid #c5cbd2; border-radius: .6rem; background: #fffdf9; }
+  .infografia-compacta li + li { margin-top: 0; }
+  .infografia-compacta li:nth-child(2), .infografia-compacta li:nth-child(3) { background: #edf2f8; }
+  .infografia-compacta .info-numero { display: grid; place-items: center; height: 2rem; width: 2rem; border-radius: 50%; color: #fff; background: #133d87; font-size: 1rem; line-height: 1; font-weight: 800; }
+  .infografia-compacta strong { display: block; margin: 0 0 .3rem; color: var(--tinta); font-size: 1rem; line-height: 1.25; }
+  .infografia-compacta .info-aviso { padding: .75rem .85rem; border-radius: .45rem; background: var(--profundo); color: white; }
+}
+@media (max-width: 560px) {
+  .infografia-compacta ol { grid-template-columns: minmax(0, 1fr); }
+}
