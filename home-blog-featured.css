@@ -1,0 +1,17 @@
+  .home-blog-featured { background: var(--suave); border-block: 1px solid #ced6e2; }
+  .home-blog-featured .home-blog-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 1.5rem; }
+  .home-blog-featured .home-blog-heading h2 { font-size: clamp(2rem, 4.4vw, 3.65rem); }
+  .home-blog-featured .home-blog-heading .enlace { align-self: flex-end; }
+  .home-blog-featured .home-blog-grid { display: grid; gap: 1.25rem; }
+  .home-blog-featured .home-blog-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: stretch; background: var(--blanco); border: 1px solid #c5cbd2; border-radius: 1rem; box-shadow: 0 10px 30px #102b5715; overflow-wrap: anywhere; }
+  .home-blog-featured .home-blog-image { min-width: 0; display: flex; align-items: center; justify-content: center; background: #e4edf8; border-radius: 1rem 0 0 1rem; padding: clamp(.7rem, 2vw, 1.35rem); }
+  .home-blog-featured .home-blog-image img { width: 100%; height: auto; border-radius: .5rem; }
+  .home-blog-featured .home-blog-copy { min-width: 0; align-self: center; padding: clamp(1.25rem, 4vw, 3.5rem); }
+  .home-blog-featured .home-blog-copy h3 { color: var(--tinta); line-height: 1.14; }
+  .home-blog-featured .home-blog-copy > p:not(.etiqueta) { color: var(--texto); margin-block: .85rem 1.15rem; }
+  .home-blog-featured .home-blog-copy .enlace { text-align: left; }
+  @media (max-width: 680px) {
+    .home-blog-featured .home-blog-card { grid-template-columns: minmax(0, 1fr); }
+    .home-blog-featured .home-blog-image { border-radius: 1rem 1rem 0 0; }
+    .home-blog-featured .home-blog-heading .enlace { align-self: flex-start; }
+  }
